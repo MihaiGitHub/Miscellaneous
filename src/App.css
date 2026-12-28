@@ -70,6 +70,13 @@
   }
 }
 
+.title {
+  color: #000;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
 #next-steps {
   display: flex;
   border-top: 1px solid var(--border);

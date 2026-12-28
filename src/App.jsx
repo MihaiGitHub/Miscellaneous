@@ -10,7 +10,7 @@ function App() {
   return (
     <>
       <section id="center">
-        <div>Miscellaneous</div>
+        <div className="title">Miscellaneous</div>
         <div>{message}</div>
       </section>
 
