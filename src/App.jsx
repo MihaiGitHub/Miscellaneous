@@ -12,6 +12,9 @@ function App() {
       <section id="center">
         <div className="title">Miscellaneous</div>
         <div>{message}</div>
+        <div>
+          <textarea autoFocus />
+        </div>
       </section>
 
       <div className="ticks"></div>
