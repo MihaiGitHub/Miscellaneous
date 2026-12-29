@@ -14,6 +14,7 @@ function App() {
         <div>{message}</div>
         <div>
           <textarea autoFocus />
+          <input maxLength={5} />
         </div>
       </section>
 
